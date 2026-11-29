@@ -2,8 +2,8 @@
   "channel": "FSN",
   "date": "2026-12-01",
   "label": "day after",
-  "fetchedAt": 1795913705856,
-  "fetchedAtIST": "29/11/2026, 6:25:05 am",
+  "fetchedAt": 1795956376355,
+  "fetchedAtIST": "29/11/2026, 6:16:16 pm",
   "events": [
     {
       "eventId": 184236063,
@@ -357,7 +357,7 @@
       "seriesNumber": "2026",
       "displaySepNum": true,
       "versionNum": 23833754,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/jjbq1v.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/1y6in3.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -374,7 +374,7 @@
       "seriesNumber": "2026",
       "displaySepNum": true,
       "versionNum": 23833754,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/jjbq1v.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/1y6in3.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -391,7 +391,7 @@
       "seriesNumber": "2026",
       "displaySepNum": true,
       "versionNum": 23833754,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/jjbq1v.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/1y6in3.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
