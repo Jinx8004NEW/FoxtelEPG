@@ -1,9 +1,9 @@
 {
   "channel": "SPS",
   "date": "2026-12-05",
-  "label": "tomorrow",
-  "fetchedAt": 1796378554122,
-  "fetchedAtIST": "4/12/2026, 3:32:34 pm",
+  "label": "today",
+  "fetchedAt": 1796414621749,
+  "fetchedAtIST": "5/12/2026, 1:33:41 am",
   "events": [
     {
       "eventId": 184454943,
@@ -68,7 +68,7 @@
       "premiereInd": false,
       "seriesNumber": "2026",
       "displaySepNum": true,
-      "versionNum": 24394253,
+      "versionNum": 24375867,
       "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/kfmpj7.png",
       "placeholder": false,
       "isMovie": false,
@@ -136,7 +136,7 @@
       "premiereInd": false,
       "seriesNumber": "2026",
       "displaySepNum": true,
-      "versionNum": 24394253,
+      "versionNum": 24375867,
       "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/kfmpj7.png",
       "placeholder": false,
       "isMovie": false,

@@ -1,9 +1,9 @@
 {
   "channel": "SP2",
   "date": "2026-12-06",
-  "label": "day after",
-  "fetchedAt": 1796378532504,
-  "fetchedAtIST": "4/12/2026, 3:32:12 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1796414600591,
+  "fetchedAtIST": "5/12/2026, 1:33:20 am",
   "events": [
     {
       "eventId": 184465443,
@@ -121,7 +121,7 @@
       "premiereInd": false,
       "seriesNumber": "2021",
       "displaySepNum": true,
-      "versionNum": 24406250,
+      "versionNum": 24373913,
       "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/emakk7.png",
       "placeholder": false,
       "isMovie": false,
