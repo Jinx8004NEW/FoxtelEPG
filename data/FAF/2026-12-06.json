@@ -1,9 +1,9 @@
 {
   "channel": "FAF",
   "date": "2026-12-06",
-  "label": "day after",
-  "fetchedAt": 1796378543957,
-  "fetchedAtIST": "4/12/2026, 3:32:23 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1796447285264,
+  "fetchedAtIST": "5/12/2026, 10:38:05 am",
   "events": [
     {
       "eventId": 184465664,
@@ -51,7 +51,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -68,7 +68,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/pzvfub.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -135,7 +135,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -152,7 +152,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -169,7 +169,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -186,7 +186,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -202,7 +202,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -219,7 +219,7 @@
       "seriesNumber": "2021",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/ow36re.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -236,7 +236,7 @@
       "pashTag": "ROUND 0",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/97c5c9.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -253,7 +253,7 @@
       "pashTag": "ROUND6",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/97c5c9.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -270,7 +270,7 @@
       "seriesNumber": "2026",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/ws70pm.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -287,7 +287,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -304,7 +304,7 @@
       "pashTag": "ROUND 0",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/97c5c9.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -320,7 +320,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/97c5c9.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -337,7 +337,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -354,7 +354,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -371,7 +371,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -388,7 +388,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -405,7 +405,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -422,7 +422,7 @@
       "pashTag": "ROUND7",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/97c5c9.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -490,7 +490,7 @@
       "pashTag": "ROUND 0",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/97c5c9.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -524,7 +524,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/pzvfub.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -541,7 +541,7 @@
       "seriesNumber": "2024",
       "displaySepNum": true,
       "versionNum": 24373946,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nqihuj.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
