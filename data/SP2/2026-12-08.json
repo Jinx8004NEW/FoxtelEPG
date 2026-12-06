@@ -1,9 +1,9 @@
 {
   "channel": "SP2",
   "date": "2026-12-08",
-  "label": "day after",
-  "fetchedAt": 1796561072077,
-  "fetchedAtIST": "6/12/2026, 6:14:32 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1796596278936,
+  "fetchedAtIST": "7/12/2026, 4:01:18 am",
   "events": [
     {
       "eventId": 184504849,
