@@ -1,9 +1,9 @@
 {
   "channel": "FAF",
   "date": "2026-12-13",
-  "label": "day after",
-  "fetchedAt": 1796982906711,
-  "fetchedAtIST": "11/12/2026, 3:25:06 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1797050721900,
+  "fetchedAtIST": "12/12/2026, 10:15:21 am",
   "events": [
     {
       "eventId": 184647471,
@@ -66,7 +66,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25011140,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/t329ah.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -453,7 +453,7 @@
       "seriesNumber": "2023",
       "displaySepNum": true,
       "versionNum": 25011140,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/t329ah.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -520,7 +520,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25011140,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/t329ah.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
