@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-13",
   "label": "today",
-  "fetchedAt": 1797118209559,
-  "fetchedAtIST": "13/12/2026, 5:00:09 am",
+  "fetchedAt": 1797158693672,
+  "fetchedAtIST": "13/12/2026, 4:14:53 pm",
   "events": [
     {
       "eventId": 184300034,
@@ -83,7 +83,7 @@
       "pashTag": "LIVE",
       "displaySepNum": true,
       "versionNum": 25129675,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/9mc3v.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7woy0.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

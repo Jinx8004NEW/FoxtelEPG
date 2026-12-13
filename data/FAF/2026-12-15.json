@@ -2,8 +2,8 @@
   "channel": "FAF",
   "date": "2026-12-15",
   "label": "day after",
-  "fetchedAt": 1797118189403,
-  "fetchedAtIST": "13/12/2026, 4:59:49 am",
+  "fetchedAt": 1797158673378,
+  "fetchedAtIST": "13/12/2026, 4:14:33 pm",
   "events": [
     {
       "eventId": 184671413,
@@ -117,7 +117,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25069022,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/5j18j1.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/97c5c9.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -150,7 +150,7 @@
       "seriesNumber": "2022",
       "displaySepNum": true,
       "versionNum": 25069022,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/tzogs8.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/nxdidp.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

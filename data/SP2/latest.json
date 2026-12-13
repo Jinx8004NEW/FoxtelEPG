@@ -2,8 +2,8 @@
   "channel": "SP2",
   "date": "2026-12-13",
   "label": "today",
-  "fetchedAt": 1797118175171,
-  "fetchedAtIST": "13/12/2026, 4:59:35 am",
+  "fetchedAt": 1797158659529,
+  "fetchedAtIST": "13/12/2026, 4:14:19 pm",
   "events": [
     {
       "eventId": 184647276,
@@ -426,7 +426,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25068951,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/6ssne.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/emakk7.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

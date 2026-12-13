@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-13",
   "label": "today",
-  "fetchedAt": 1797118215225,
-  "fetchedAtIST": "13/12/2026, 5:00:15 am",
+  "fetchedAt": 1797158699418,
+  "fetchedAtIST": "13/12/2026, 4:14:59 pm",
   "events": [
     {
       "eventId": 184300050,
@@ -131,7 +131,7 @@
       "pashTag": "LIVE",
       "displaySepNum": true,
       "versionNum": 25129695,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/9mc3v.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7woy0.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
