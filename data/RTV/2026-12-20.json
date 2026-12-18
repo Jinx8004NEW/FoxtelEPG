@@ -2,8 +2,8 @@
   "channel": "RTV",
   "date": "2026-12-20",
   "label": "day after",
-  "fetchedAt": 1797549378334,
-  "fetchedAtIST": "18/12/2026, 4:46:18 am",
+  "fetchedAt": 1797563326244,
+  "fetchedAtIST": "18/12/2026, 8:38:46 am",
   "events": [
     {
       "eventId": 184331695,
@@ -260,7 +260,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25561449,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7j38t.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -326,7 +326,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25561449,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7j38t.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -374,7 +374,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25561449,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7j38t.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

@@ -2,8 +2,8 @@
   "channel": "RTV",
   "date": "2026-12-18",
   "label": "today",
-  "fetchedAt": 1797549375721,
-  "fetchedAtIST": "18/12/2026, 4:46:15 am",
+  "fetchedAt": 1797563323453,
+  "fetchedAtIST": "18/12/2026, 8:38:43 am",
   "events": [
     {
       "eventId": 184331633,
@@ -16,7 +16,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25561449,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7j38t.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
