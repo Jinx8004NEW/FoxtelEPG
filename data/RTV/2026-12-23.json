@@ -1,9 +1,9 @@
 {
   "channel": "RTV",
   "date": "2026-12-23",
-  "label": "day after",
-  "fetchedAt": 1797852109813,
-  "fetchedAtIST": "21/12/2026, 4:51:49 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1797885287942,
+  "fetchedAtIST": "22/12/2026, 2:04:47 am",
   "events": [
     {
       "eventId": 184331783,

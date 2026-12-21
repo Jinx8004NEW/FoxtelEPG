@@ -1,9 +1,9 @@
 {
   "channel": "ES2",
   "date": "2026-12-23",
-  "label": "day after",
-  "fetchedAt": 1797852104019,
-  "fetchedAtIST": "21/12/2026, 4:51:44 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1797885282385,
+  "fetchedAtIST": "22/12/2026, 2:04:42 am",
   "events": [
     {
       "eventId": 184518491,
