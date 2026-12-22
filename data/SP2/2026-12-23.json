@@ -2,8 +2,8 @@
   "channel": "SP2",
   "date": "2026-12-23",
   "label": "tomorrow",
-  "fetchedAt": 1797885243307,
-  "fetchedAtIST": "22/12/2026, 2:04:03 am",
+  "fetchedAt": 1797914916394,
+  "fetchedAtIST": "22/12/2026, 10:18:36 am",
   "events": [
     {
       "eventId": 184843919,
@@ -120,7 +120,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25875421,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/4nfic6.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

@@ -2,8 +2,8 @@
   "channel": "FS3",
   "date": "2026-12-23",
   "label": "tomorrow",
-  "fetchedAt": 1797885248910,
-  "fetchedAtIST": "22/12/2026, 2:04:08 am",
+  "fetchedAt": 1797914922429,
+  "fetchedAtIST": "22/12/2026, 10:18:42 am",
   "events": [
     {
       "eventId": 184844118,
@@ -65,7 +65,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25879499,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/kmm84b.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -114,7 +114,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25879499,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/l06dzd.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/8uirwd.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-23",
   "label": "tomorrow",
-  "fetchedAt": 1797885265716,
-  "fetchedAtIST": "22/12/2026, 2:04:25 am",
+  "fetchedAt": 1797914940768,
+  "fetchedAtIST": "22/12/2026, 10:19:00 am",
   "events": [
     {
       "eventId": 184843859,
@@ -48,7 +48,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25875987,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/kmm84b.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
