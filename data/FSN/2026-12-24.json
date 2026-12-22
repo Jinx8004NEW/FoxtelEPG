@@ -1,9 +1,9 @@
 {
   "channel": "FSN",
   "date": "2026-12-24",
-  "label": "day after",
-  "fetchedAt": 1797953077101,
-  "fetchedAtIST": "22/12/2026, 8:54:37 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1797973786587,
+  "fetchedAtIST": "23/12/2026, 2:39:46 am",
   "events": [
     {
       "eventId": 184375744,

@@ -1,9 +1,9 @@
 {
   "channel": "FS3",
   "date": "2026-12-24",
-  "label": "day after",
-  "fetchedAt": 1797953094934,
-  "fetchedAtIST": "22/12/2026, 8:54:54 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1797973804077,
+  "fetchedAtIST": "23/12/2026, 2:40:04 am",
   "events": [
     {
       "eventId": 184948478,
