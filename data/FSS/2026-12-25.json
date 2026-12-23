@@ -1,9 +1,9 @@
 {
   "channel": "FSS",
   "date": "2026-12-25",
-  "label": "day after",
-  "fetchedAt": 1798050264729,
-  "fetchedAtIST": "23/12/2026, 11:54:24 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1798070119094,
+  "fetchedAtIST": "24/12/2026, 5:25:19 am",
   "events": [
     {
       "eventId": 184884928,
