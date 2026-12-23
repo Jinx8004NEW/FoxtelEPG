@@ -2,8 +2,8 @@
   "channel": "RTV",
   "date": "2026-12-25",
   "label": "day after",
-  "fetchedAt": 1797973846092,
-  "fetchedAtIST": "23/12/2026, 2:40:46 am",
+  "fetchedAt": 1797998355149,
+  "fetchedAtIST": "23/12/2026, 9:29:15 am",
   "events": [
     {
       "eventId": 184331839,
@@ -32,7 +32,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25993452,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7j38t.jpg",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/30/8217712200217467813_169.jpeg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -607,7 +607,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25993452,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7j38t.jpg",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/30/8217712200217467813_169.jpeg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -671,7 +671,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25993452,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7j38t.jpg",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/30/8217712200217467813_169.jpeg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -735,7 +735,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 25993452,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/7j38t.jpg",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/30/8217712200217467813_169.jpeg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
