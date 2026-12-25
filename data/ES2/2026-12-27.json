@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-27",
   "label": "day after",
-  "fetchedAt": 1798145858412,
-  "fetchedAtIST": "25/12/2026, 2:27:38 am",
+  "fetchedAt": 1798170610362,
+  "fetchedAtIST": "25/12/2026, 9:20:10 am",
   "events": [
     {
       "eventId": 184610375,
@@ -98,7 +98,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 26166501,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/9mc3v.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -263,7 +263,7 @@
       "episodeNumber": "74",
       "displaySepNum": true,
       "versionNum": 26166501,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/apx8qd.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -313,7 +313,7 @@
       "episodeNumber": "76",
       "displaySepNum": true,
       "versionNum": 26166501,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/apx8qd.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -346,7 +346,7 @@
       "pashTag": "LIVE",
       "displaySepNum": true,
       "versionNum": 26166501,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/aan26r.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

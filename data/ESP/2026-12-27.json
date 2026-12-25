@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2026-12-27",
   "label": "day after",
-  "fetchedAt": 1798145852428,
-  "fetchedAtIST": "25/12/2026, 2:27:32 am",
+  "fetchedAt": 1798170603724,
+  "fetchedAtIST": "25/12/2026, 9:20:03 am",
   "events": [
     {
       "eventId": 184610355,
@@ -36,7 +36,7 @@
       "pashTag": "LIVE",
       "displaySepNum": true,
       "versionNum": 26166410,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/apx8qd.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -72,7 +72,7 @@
       "pashTag": "LIVE",
       "displaySepNum": true,
       "versionNum": 26166410,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/apx8qd.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
