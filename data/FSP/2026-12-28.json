@@ -1,9 +1,9 @@
 {
   "channel": "FSP",
   "date": "2026-12-28",
-  "label": "day after",
-  "fetchedAt": 1798304794592,
-  "fetchedAtIST": "26/12/2026, 10:36:34 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1798326829297,
+  "fetchedAtIST": "27/12/2026, 4:43:49 am",
   "events": [
     {
       "eventId": 184966741,
