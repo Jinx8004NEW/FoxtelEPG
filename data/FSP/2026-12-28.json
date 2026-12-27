@@ -1,10 +1,27 @@
 {
   "channel": "FSP",
   "date": "2026-12-28",
-  "label": "tomorrow",
-  "fetchedAt": 1798393057287,
-  "fetchedAtIST": "27/12/2026, 11:07:37 pm",
+  "label": "today",
+  "fetchedAt": 1798413794903,
+  "fetchedAtIST": "28/12/2026, 4:53:14 am",
   "events": [
+    {
+      "eventId": 184966740,
+      "programTitle": "Live: Test: RSA v ENG 2nd Test Day 2",
+      "channelId": 93,
+      "scheduledDate": 1798356600000,
+      "duration": 480,
+      "episodeTitle": "RSA v ENG 2nd Test Day 2",
+      "parentalRating": "NC",
+      "premiereInd": false,
+      "pashTag": "LIVE",
+      "displaySepNum": true,
+      "versionNum": 26363233,
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/qcqj56.png",
+      "placeholder": false,
+      "isMovie": false,
+      "adultsOnly": false
+    },
     {
       "eventId": 184966741,
       "programTitle": "BBL: Thunder v Sixers",
