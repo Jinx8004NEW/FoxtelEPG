@@ -2,8 +2,8 @@
   "channel": "FSN",
   "date": "2026-12-28",
   "label": "tomorrow",
-  "fetchedAt": 1798326799185,
-  "fetchedAtIST": "27/12/2026, 4:43:19 am",
+  "fetchedAt": 1798341653873,
+  "fetchedAtIST": "27/12/2026, 8:50:53 am",
   "events": [
     {
       "eventId": 184988848,
@@ -340,7 +340,7 @@
       "seriesNumber": "2026",
       "displaySepNum": true,
       "versionNum": 26166552,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/17/placeholder-16x9-beam.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/cswlhd.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

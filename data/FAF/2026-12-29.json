@@ -2,8 +2,8 @@
   "channel": "FAF",
   "date": "2026-12-29",
   "label": "day after",
-  "fetchedAt": 1798326824716,
-  "fetchedAtIST": "27/12/2026, 4:43:44 am",
+  "fetchedAt": 1798341688527,
+  "fetchedAtIST": "27/12/2026, 8:51:28 am",
   "events": [
     {
       "eventId": 184959624,
@@ -134,7 +134,7 @@
       "seriesNumber": "2006",
       "displaySepNum": true,
       "versionNum": 26279039,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/dpg9xw.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/5j18j1.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -151,7 +151,7 @@
       "seriesNumber": "2018",
       "displaySepNum": true,
       "versionNum": 26279039,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/dpg9xw.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/yiarv8.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -167,7 +167,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 26279039,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/5j18j1.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/yiarv8.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -252,7 +252,7 @@
       "pashTag": "ROUND 0",
       "displaySepNum": true,
       "versionNum": 26279039,
-      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/t329ah.png",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/mq25d8.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
@@ -387,7 +387,7 @@
       "seriesNumber": "2026",
       "displaySepNum": true,
       "versionNum": 26279039,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/dpg9xw.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false

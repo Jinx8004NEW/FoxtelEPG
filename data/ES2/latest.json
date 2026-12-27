@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2026-12-27",
   "label": "today",
-  "fetchedAt": 1798326851177,
-  "fetchedAtIST": "27/12/2026, 4:44:11 am",
+  "fetchedAt": 1798341717084,
+  "fetchedAtIST": "27/12/2026, 8:51:57 am",
   "events": [
     {
       "eventId": 184610369,
@@ -194,7 +194,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 26339246,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/9mc3v.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
