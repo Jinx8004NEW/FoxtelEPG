@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2026-12-28",
   "label": "today",
-  "fetchedAt": 1798429893695,
-  "fetchedAtIST": "28/12/2026, 9:21:33 am",
+  "fetchedAt": 1798461584407,
+  "fetchedAtIST": "28/12/2026, 6:09:44 pm",
   "events": [
     {
       "eventId": 184933915,
@@ -233,7 +233,7 @@
       "premiereInd": false,
       "seriesNumber": "2025",
       "displaySepNum": true,
-      "versionNum": 26451821,
+      "versionNum": 26460085,
       "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/8e0ks.png",
       "placeholder": false,
       "isMovie": false,
