@@ -1,9 +1,9 @@
 {
   "channel": "FAF",
   "date": "2026-12-31",
-  "label": "day after",
-  "fetchedAt": 1798545004987,
-  "fetchedAtIST": "29/12/2026, 5:20:04 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1798572135857,
+  "fetchedAtIST": "30/12/2026, 12:52:15 am",
   "events": [
     {
       "eventId": 185003406,

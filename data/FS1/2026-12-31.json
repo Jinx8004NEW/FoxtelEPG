@@ -1,9 +1,9 @@
 {
   "channel": "FS1",
   "date": "2026-12-31",
-  "label": "day after",
-  "fetchedAt": 1798544987515,
-  "fetchedAtIST": "29/12/2026, 5:19:47 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1798572118134,
+  "fetchedAtIST": "30/12/2026, 12:51:58 am",
   "events": [
     {
       "eventId": 185003285,

@@ -1,10 +1,27 @@
 {
   "channel": "FSP",
   "date": "2026-12-30",
-  "label": "tomorrow",
-  "fetchedAt": 1798545009446,
-  "fetchedAtIST": "29/12/2026, 5:20:09 pm",
+  "label": "today",
+  "fetchedAt": 1798572140382,
+  "fetchedAtIST": "30/12/2026, 12:52:20 am",
   "events": [
+    {
+      "eventId": 184977828,
+      "programTitle": "Live: Test: RSA v ENG 2nd Test Day 4",
+      "channelId": 93,
+      "scheduledDate": 1798529400000,
+      "duration": 490,
+      "episodeTitle": "RSA v ENG 2nd Test Day 4",
+      "parentalRating": "NC",
+      "premiereInd": false,
+      "pashTag": "LIVE",
+      "displaySepNum": true,
+      "versionNum": 26566858,
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/rs4n18.png",
+      "placeholder": false,
+      "isMovie": false,
+      "adultsOnly": false
+    },
     {
       "eventId": 184977829,
       "programTitle": "Live: W T20: RSA v IND Game 3",
