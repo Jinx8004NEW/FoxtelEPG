@@ -2,8 +2,8 @@
   "channel": "ESP",
   "date": "2027-01-01",
   "label": "day after",
-  "fetchedAt": 1798572160468,
-  "fetchedAtIST": "30/12/2026, 12:52:40 am",
+  "fetchedAt": 1798592438356,
+  "fetchedAtIST": "30/12/2026, 6:30:38 am",
   "events": [
     {
       "eventId": 184734042,
@@ -117,7 +117,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 26598511,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/2/9mc3v.png",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
