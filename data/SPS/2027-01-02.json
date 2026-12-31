@@ -1,9 +1,9 @@
 {
   "channel": "SPS",
   "date": "2027-01-02",
-  "label": "day after",
-  "fetchedAt": 1798717488943,
-  "fetchedAtIST": "31/12/2026, 5:14:48 pm",
+  "label": "tomorrow",
+  "fetchedAt": 1798744470344,
+  "fetchedAtIST": "1/1/2027, 12:44:30 am",
   "events": [
     {
       "eventId": 185062188,
