@@ -2,8 +2,8 @@
   "channel": "ES2",
   "date": "2027-01-03",
   "label": "day after",
-  "fetchedAt": 1798744489819,
-  "fetchedAtIST": "1/1/2027, 12:44:49 am",
+  "fetchedAt": 1798765292007,
+  "fetchedAtIST": "1/1/2027, 6:31:32 am",
   "events": [
     {
       "eventId": 184759555,
@@ -248,7 +248,7 @@
       "premiereInd": false,
       "displaySepNum": true,
       "versionNum": 26771363,
-      "imageUrl": "",
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/z7m2c4.jpg",
       "placeholder": false,
       "isMovie": false,
       "adultsOnly": false
