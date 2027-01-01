@@ -1,10 +1,26 @@
 {
   "channel": "FS1",
   "date": "2027-01-02",
-  "label": "tomorrow",
-  "fetchedAt": 1798804685867,
-  "fetchedAtIST": "1/1/2027, 5:28:05 pm",
+  "label": "today",
+  "fetchedAt": 1798831546836,
+  "fetchedAtIST": "2/1/2027, 12:55:46 am",
   "events": [
+    {
+      "eventId": 185020586,
+      "programTitle": "BBL: Strikers v Thunder",
+      "channelId": 9,
+      "scheduledDate": 1798807800000,
+      "duration": 190,
+      "episodeTitle": "Strikers v Thunder",
+      "parentalRating": "NC",
+      "premiereInd": false,
+      "displaySepNum": true,
+      "versionNum": 26793214,
+      "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/4e7y5s.png",
+      "placeholder": false,
+      "isMovie": false,
+      "adultsOnly": false
+    },
     {
       "eventId": 185048835,
       "programTitle": "BBL: Renegades v Hurricanes",
