@@ -2,8 +2,8 @@
   "channel": "SPS",
   "date": "2027-01-02",
   "label": "today",
-  "fetchedAt": 1798851580279,
-  "fetchedAtIST": "2/1/2027, 6:29:40 am",
+  "fetchedAt": 1798887505224,
+  "fetchedAtIST": "2/1/2027, 4:28:25 pm",
   "events": [
     {
       "eventId": 185020518,
@@ -230,7 +230,7 @@
       "premiereInd": false,
       "seriesNumber": "2023",
       "displaySepNum": true,
-      "versionNum": 26793229,
+      "versionNum": 26878156,
       "imageUrl": "https://images1.resources.foxtel.com.au/store2/mount1/16/4/6u3xg.png",
       "placeholder": false,
       "isMovie": false,
